@@ -93,7 +93,7 @@ This section is important because it outlines the concepts that you will later i
 :pencil2: As mentioned before, this API allows users to post food recipes and comment on other recipes. There are several categories by which recipes are divided and therefore can be reached by the users. For instance. the categories can be vegan, high protein, low protein, meat-based, etc. Each category,  may or may not contain related recipes. For instance, there might not be any vegan recipes posted or there might be several of them.
 Anyone can read the recipes and the comments whereas to write down a comment or a recipe they need to sign in. Users that have an account can also save their favorite recipes.
 
-![](C:\Users\niloo\Desktop\pwp diagram.png)
+
 ---
 
 ## API uses
@@ -148,4 +148,4 @@ More information on this API on this page: https://spoonacular.com/food-api.
 |||| 
 |||| 
 |||| 
-|||| 
+||||
