@@ -78,7 +78,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
-Users table
+✏️ : Users table
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -93,7 +93,15 @@ Users table
 |id|integer|Can not be null||Unique|Priamry key| 
 |title|string|Can not be null|||| 
 |content|string|Can not be null|||| 
-|user_id|integer|Can not be null|||Foreign Key| 
+|user_id|integer|Can not be null|||Foreign Key|
+ 
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|Can not be null||Unique|Priamry key| 
+|comment_body|string|Can not be null|||| 
+|user_id|integer|Can not be null|||Foreign Key|
+|recipe_id|integer|Can not be null|||Foreign Key| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -137,8 +145,8 @@ Users table
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Niloofar Meftahi|| 
+||Maha Eldamnhory|| 
+||Marwa Zabara|| 
 |||| 
 |||| 
