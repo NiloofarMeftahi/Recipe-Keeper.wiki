@@ -78,13 +78,22 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
+Users table
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer|Can not be null||Unique|Priamry key| 
+|username|string|Can not be null||Unique|| 
+|password|string|Can not be null||Unique|| 
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|Can not be null||Unique|Priamry key| 
+|title|string|Can not be null|||| 
+|content|string|Can not be null|||| 
+|user_id|integer|Can not be null|||Foreign Key| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
