@@ -78,7 +78,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
-✏️ : Users table
+
+Users table
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -87,6 +88,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |username|string|Can not be null||Unique|| 
 |password|string|Can not be null||Unique|| 
 
+Recipes table
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -94,6 +97,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |title|string|Can not be null|||| 
 |content|string|Can not be null|||| 
 |user_id|integer|Can not be null|||Foreign Key|
+
+Comments table
  
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
