@@ -132,6 +132,8 @@ Favorites table
 |user_id|integer|Can not be null|||Primary key, Foreign key| 
 |recipe_id|integer|Can not be null|||Primary key, Foreign key| 
 
+![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/668d534eef6cff4bca32b46e15e6ce14e279f2a9/MicrosoftTeams-image.png)
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
