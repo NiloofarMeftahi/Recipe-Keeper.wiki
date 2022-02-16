@@ -177,8 +177,8 @@ Favorites table
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Niloofar Meftahi|| 
-||Maha Eldamnhory|| 
-||Marwa Zabara|| 
+|Implimenting the database and the test data, updating the wiki page|Niloofar Meftahi|6 h| 
+|Implimenting the database and the test data, Creating the diagram|Maha Eldamnhory|4.5 h| 
+|Implimenting the database and the test data|Marwa Zabara|| 
 |||| 
 |||| 
