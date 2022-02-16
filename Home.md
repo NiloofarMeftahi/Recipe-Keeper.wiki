@@ -144,7 +144,7 @@ More information on this API on this page: https://spoonacular.com/food-api.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+||5|| 
 |||| 
 |||| 
 |||| 
