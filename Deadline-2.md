@@ -108,6 +108,22 @@ Comments table
 |user_id|integer|Can not be null|||Foreign Key|
 |recipe_id|integer|Can not be null|||Foreign Key| 
 
+Categories table
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|Can not be null||Unique|Priamry key| 
+|name|string|Can not be null||Unique|| 
+
+ Category_Recipe table
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|Cat_id|integer|Can not be null|||Primary key, Foreign key| 
+|Recipe_id|integer|Can not be null|||Primary key, Foreign key| 
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
