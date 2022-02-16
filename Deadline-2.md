@@ -124,6 +124,15 @@ Categories table
 |Cat_id|integer|Can not be null|||Primary key, Foreign key| 
 |Recipe_id|integer|Can not be null|||Primary key, Foreign key| 
 
+Favorites table
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|user_id|integer|Can not be null|||Primary key, Foreign key| 
+|recipe_id|integer|Can not be null|||Primary key, Foreign key| 
+
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
