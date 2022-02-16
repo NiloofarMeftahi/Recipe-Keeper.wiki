@@ -177,9 +177,9 @@ Favorites table
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementing the database and the test data, updating the wiki page|Niloofar Meftahi|6 h| 
+|Implementing the database and the test data, updating the wiki page|Niloofar Meftahi|5.5 h| 
 |Implementing the database and the test data, Creating the diagram|Maha Eldamnhory|4.5 h| 
 |Implementing the database and the test data|Marwa Zabara|4h| 
 
 
-We have been collaborating online for implementing the database.
+We have been collaborating online to implement the database.
