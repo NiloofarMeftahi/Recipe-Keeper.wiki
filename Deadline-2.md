@@ -4,6 +4,8 @@
 
 [requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/files/8084520/requirements.txt)
  (requirements.txt with the dependencies)
+
+
 # Important information for Deadline 2
 
 
@@ -177,6 +179,8 @@ Favorites table
 ---
 
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
+
+https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/75b28f5a8b5defd2805efaa42391a6c08b8b9215/RecipeKeeper.db
 
 ---
 
