@@ -1,7 +1,9 @@
 
-[requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/files/8083713/requirements.txt)
+[requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/files/8084515/requirements.txt)
 
-[requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/files/8083715/requirements.txt) (requirements.txt with the dependencies)
+
+[requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/files/8084520/requirements.txt)
+ (requirements.txt with the dependencies)
 # Important information for Deadline 2
 
 
