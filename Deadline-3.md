@@ -1,7 +1,7 @@
 # Important information for Deadline 3
 <h2>link to the API code:</h2>
 
-https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/97d5531a3e45a935cf7cdcbd1ac2df5b27071327/model%20(2).py
+https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/f701fe01c638d0b062b653bbb2bd4328a3fd87b1/model.py
 
 
 
