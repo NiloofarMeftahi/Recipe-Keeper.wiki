@@ -64,6 +64,9 @@ Include a state diagram of your application, in which each resource is a state. 
 
 :pencil2: *Draw here your state machine diagram*
 
+
+![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/55be0eb4a5b0c50cee1c764019683f5acaf389ab/Deadline4/api_diagram.jpg)
+
 ---
 
 ## API design
