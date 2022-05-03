@@ -111,7 +111,7 @@ Describe at least two clients or services that could use your Web API. You must 
 ---
 
 :pencil2: Since this API contains a wide variety of food recipes in different categories, applications that are related to diet can use it. For instance, an application that is used by athletes can retrieve food recipes from the API based on criteria set in the application.
-Moreover, medical applications can also use this API as a source for suggesting recipes to patients based on their needs. Another use of this API that comes to mind is if it collaborates with cooking applications.
+Moreover, medical applications can also use this API as a source for suggesting recipes to patients based on their needs. Another use of this API that comes to mind is if it collaborates with cooking applications. Since we are looking for a machine to be the client of this API a reasonable possibility is to have applications such as diet applications, allergy, or athletic applications use this API to get recommendations based on their need. For instance, we can have a service in which the user can send a request for a recommendation, and the service can make an API calls, search and compare the data until it finds a suitable recommendation.
 
 
 
