@@ -93,7 +93,7 @@ This section is important because it outlines the concepts that you will later i
 :pencil2: As mentioned before, this API allows users to post food recipes and comment on other recipes. There are several categories by which recipes are divided and therefore can be reached by the users. For instance. the categories can be vegan, high protein, low protein, meat-based, etc. Each category,  may or may not contain related recipes. For instance, there might not be any vegan recipes posted or there might be several of them.
 Anyone can read the recipes and the comments whereas to write down a comment or a recipe they need to sign in. Users that have an account can also save their favorite recipes.
 
-![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/313db9d80417161202804cd2aa50686a5696cbd1/pwp%20diagram.png)
+![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/1a5511bae46d7c06533de669f37322c9d5e315d3/Deadline1/pwp%20diagram-last.png)
 ---
 
 ## API uses
