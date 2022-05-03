@@ -2,7 +2,7 @@
 [requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/c8f89b2ea504a5e5cb81f588df138695f2c6d648/Deadline2/requirements.txt)
 
 
-[requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/files/8084520/requirements.txt)
+[requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/dd7133e7ab10799c58a3b926687f3e9bf4574e5b/Deadline2/requirements-dep.txt)
  (requirements.txt with the dependencies)
 
 Link to the database:
