@@ -182,7 +182,7 @@ Favorites table
 
 Link to the database:
 
-https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/75b28f5a8b5defd2805efaa42391a6c08b8b9215/RecipeKeeper.db
+https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/01c3231c4a4afe2a5d15e3ae7cf7b6aa2bdd3e91/Deadline2/RecipeKeeper.db
 
 Link to the code:
 
