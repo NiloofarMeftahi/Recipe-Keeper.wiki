@@ -1,17 +1,4 @@
 
-[requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/c8f89b2ea504a5e5cb81f588df138695f2c6d648/Deadline2/requirements.txt)
-
-
-[requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/dd7133e7ab10799c58a3b926687f3e9bf4574e5b/Deadline2/requirements-dep.txt)
- (requirements.txt with the dependencies)
-
-Link to the database:
-
-https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/75b28f5a8b5defd2805efaa42391a6c08b8b9215/RecipeKeeper.db
-
-Link to the code:
-
-https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/f05e73e487b6a9d895de2e964a53b0ffb7f5c12b/projcet.py
 
 
 
@@ -186,6 +173,21 @@ Favorites table
 </details>
 
 ---
+
+[requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/c8f89b2ea504a5e5cb81f588df138695f2c6d648/Deadline2/requirements.txt)
+
+
+[requirements.txt](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/dd7133e7ab10799c58a3b926687f3e9bf4574e5b/Deadline2/requirements-dep.txt)
+ (requirements.txt with the dependencies)
+
+Link to the database:
+
+https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/75b28f5a8b5defd2805efaa42391a6c08b8b9215/RecipeKeeper.db
+
+Link to the code:
+
+https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/f05e73e487b6a9d895de2e964a53b0ffb7f5c12b/projcet.py
+
 
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
