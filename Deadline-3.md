@@ -64,8 +64,12 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|user       |/api/user/        |                      |                      |             |
+|recipe     |/api/recipes/
+|    | /api/user/<user/recipes/    |                      |                      |             |
+|comment|/api/<recipe/comment/ 
+|     |  /api/user/<user/<recipe/comment/             |                      |                      |             |
+|favorits|              |                      |                      |             |
 
 ---
 
