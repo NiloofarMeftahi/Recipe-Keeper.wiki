@@ -127,7 +127,10 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ---
 
 :pencil2: <strong>We have chosen Mason as our hypermedia format because it has a very clear syntax for defining hypermedia elements and connecting them to body. With Mason we can get hypermedia elements for linking and modifying data, features for communicating to client developers and standardized error handling. Mason also is a very good option, since it is easy to adopt in existing solutions and is completely based on JSON
+![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/master/Picture1.png)
+![]https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/master/Picture2.png
 
+The above result is taken from our API, it can be seen how one resource can link to other related resources using the reserved name @controls. For this specific resource, “Recipe” ,we can see how it become connected to comments resource.
 </strong>
 
 
