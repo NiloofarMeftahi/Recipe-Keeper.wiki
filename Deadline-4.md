@@ -126,7 +126,9 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <strong>Write your description here</strong>
+:pencil2: <strong>We have chosen [Mason](https://github.com/JornWildt/Mason) as our hypermedia format because it has a very clear syntax for defining hypermedia elements and connecting them to body. With Mason we can get hypermedia elements for linking and modifying data, features for communicating to client developers and standardized error handling. Mason also is a very good option, since it is easy to adopt in existing solutions and is completely based on JSON
+
+</strong>
 
 
 ---
