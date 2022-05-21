@@ -130,6 +130,13 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/master/Picture1.png)
 
 The above result is taken from our API, it can be seen how one resource can link to other related resources using the reserved name @controls. For this specific resource, “Recipe” ,we can see how it become connected to comments resource.
+
+For custom link relations, we needed to implement some custom links;
+- there is a relation called " recipes" to indicate a control that leads to a collection of all recipes. 
+-  "userrecipes" that leads to recipes of specific user.
+-  "single_recipe" that leads to specific recipe.
+-  "recipe_comments" leads to a collection of all comments that belong to specific recipe.
+
 </strong>
 
 
