@@ -64,12 +64,12 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|user       |/api/user/        |     get all users                 |       get, post, delete, put               |             |
+|user       |/api/user/        |     get all users                 |       get, post, delete, put               |     Implemented        |
 |recipe     |/api/recipes/|get all recipes| get, post, delete, put|
-|    | /api/user/<user/recipes/    |    get all recipes that belong to specific user |                      |             |
-|comment|/api/<recipe>/comment/ |get all comments that belong to specific recipe| get, post, delete, put|
-|     |  /api/user/<user>/<recipe>/comment/             |    get a specific comment that a user made on selected recipe                  |                      |             |
-|favorits|              |                      |                      |             |
+|    | /api/user/<user/recipes/    |    get all recipes that belong to specific user |                      |    Implemented         |
+|comment|/api/<recipe>/comment/ |get all comments that belong to specific recipe| get, post, delete, put|Implemented
+|     |  /api/user/<user>/<recipe>/comment/             |    get a specific comment that a user made on selected recipe                  |  Implemented                    |             |
+|favorits|              |                      |                      |             |still in progress
 
 ---
 
