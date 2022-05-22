@@ -116,6 +116,8 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
+From the beginning, we worked more on the implementation part, and we did not realize that updating the wiki is as important. Hence, although we had done many parts of the implementation it was not documented properly. Moreover, although we connected the Github application on PC to the web version from the beginning, we did not use it to upload everything easily until late in the project.
+Also, we learned that we need to be more organized and manage our time more effectively, and will try to start the exercises early as we can. Regarding the teamwork, we think it would have been better if we had regular meetings and it would be more effective if we had met in person. 
 
 
 
