@@ -156,6 +156,14 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+Developing API applications is a practical skill to learn. Starting the course, we were excited to acquire this skill. Moreover, some of us already had experience in web development. Therefore, we thought it would not be difficult to handle the course. However, this was not true. This subject turned out to be very different from our experience.
+There were some obstacles that we encountered. For instance, finding other helpful resources to complement the resources we had in order to address some of our issues was difficult. To name one, we could not find a solution for any problem we faced on StackOverflow. 
+Some of the exercises were too generalized to support our learning to implement the project.
+The process in general was stressful to some of us which itself can decrease the functionality.
+On the bright side, we learned to work with a new framework- Flask, use SQLAlchemy, and create a basic web API.
+Moreover, the instructor was flexible regarding the deadlines, gave us chances to improve our work, and tried to take off the pressure by ensuring us that there is time to improve.
+The easiest part of the project in practice turned out to be developing the database. 
+
 
 
 ## Comments about the course
