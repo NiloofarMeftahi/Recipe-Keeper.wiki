@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
 In the recipe part of the API, the content includes both recipe and ingredients, it is more practical if the ingredients be a separate attribute. 
 Moreover, we have not implemented the favorite parts yet. This part of the API seems to be important. Especially if a rating system is considered so the recipes can be rated. Both having separate attribute for ingredients and having a rating system makes the API more practical for applications to use it as a food suggestion resource based on different criteria.
 
@@ -116,7 +116,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 From the beginning, we worked more on the implementation part, and we did not realize that updating the wiki is as important. Hence, although we had done many parts of the implementation it was not documented properly. Moreover, although we connected the Github application on PC to the web version from the beginning, we did not use it to upload everything easily until late in the project.
 Also, we learned that we need to be more organized and manage our time more effectively, and will try to start the exercises early as we can. Regarding the teamwork, we think it would have been better if we had regular meetings and it would be more effective if we had met in person. 
 
@@ -157,7 +157,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
 Developing API applications is a practical skill to learn. Starting the course, we were excited to acquire this skill. Moreover, some of us already had experience in web development. Therefore, we thought it would not be difficult to handle the course. However, this was not true. This subject turned out to be very different from our experience.
 There were some obstacles that we encountered. For instance, finding other helpful resources to complement the resources we had in order to address some of our issues was difficult. To name one, we could not find a solution for any problem we faced on StackOverflow. 
@@ -203,7 +203,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: 
 
 
 First, this course is only 5 credits which does not seem to be compatible with its duration and workload. It would have been more reasonable to consider more credits for such a course. 
