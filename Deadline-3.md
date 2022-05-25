@@ -207,7 +207,23 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: JSON schemas are useful for validating incoming POST and PUT requests. They tell what attributes the document can have with their types, and what kinds of values they can take. Besides, Json schemas define which attributes are required. Method to define schemas were implemented within our model file. For example in user class we can see the following json_schema method:
+
+![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/master/User_schema.PNG)
+
+ In the json_schema method within the user class, We can see the required attributes are {username , password} and we can see their description.The method is forming a JSON schema as a dictionary, and return it. The schema needs to ensure that both username and password are required properties, and that they are of the correct type and format. In user resource, we can see how we use the mentioned method to validate the coming values. Validate and ValidationError were imported from jsonschema module so we can validate POST and PUT requests in the implemented resources.
+
+![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/master/User_validation.PNG)
+
+for testing we tried to enter a number in the username and the result can be seen as following
+
+![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/master/User_Error.PNG)
+
+And we can see the same for recipes and comments resources.
+![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/master/recipe.PNG)
+
+![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/master/Comments.PNG)
+
 
 ---
 
