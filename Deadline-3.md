@@ -197,28 +197,13 @@ An Example from our project, when entering the following URL.
 `http://127.0.0.1:5000/api/user/My_name/`
 
 URL converters will convert "My_name" string to Python types when resolving a route.
-in our code we have registered the following URLs
-
-`api.add_resource(UsersCollection, "/api/user/", endpoint = "user")`
+in our code we have used converters as following, to get specific user by it's unique name or all his/her own recipes. Also to get a recipe by it's unique title:
 
 `api.add_resource(UserItem, "/api/user/<user>/")`
 
 `api.add_resource(RecipesCollection, "/api/user/<user>/recipes/", endpoint = "userrecipes")`
 
-`api.add_resource(RecipesCollection, "/api/recipes/", endpoint = "recipes")`
-
 `api.add_resource(RecipeItem, "/api/recipes/<recipe>/",endpoint = "single_recipe")`
-
-`api.add_resource(CommentsCollection, "/api/user/<user>/<recipe>/comment/", endpoint="user_comment")`
-
-hence, we can see that converters are used in different URI 
-
-`api.add_resource(CommentsCollection, "/api/<recipe>/comment/" , endpoint="recipe_comments")`
-
-`api.add_resource(CommentItem, "/api/user/<recipe>/comment/", endpoint="user_comment_Item")`
-
-
-
 
 ---
 
