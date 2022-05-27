@@ -79,7 +79,6 @@ Explain how you would improve your RESTful API and your client application. Try 
 :pencil2: 
 In the recipe part of the API, the content includes both recipe and ingredients, it is more practical if the ingredients be a separate attribute. 
 Moreover, we have not implemented the favorite parts yet. This part of the API seems to be important. Especially if a rating system is considered so the recipes can be rated. Both having separate attribute for ingredients and having a rating system makes the API more practical for applications to use it as a food suggestion resource based on different criteria.
-
 In addition, we would like to improve the User Interface by utilizing Bootstrap and CSS.
 
 ## Lessons learnt
