@@ -190,7 +190,35 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: URL converters is mainly to convert strings to Python types when resolving a route, and then Python types to strings when constructing a URI. We needed to take advantage of converters In our project, since they are good tool for increasing consistency within the code.however, converters have a lot of intermediate steps in the hierarchy.
+
+An Example from our project, when entering the following URL.
+
+`http://127.0.0.1:5000/api/user/My_name/`
+
+URL converters will convert "My_name" string to Python types when resolving a route.
+in our code we have registered the following URLs
+
+`api.add_resource(UsersCollection, "/api/user/", endpoint = "user")`
+
+`api.add_resource(UserItem, "/api/user/<user>/")`
+
+`api.add_resource(RecipesCollection, "/api/user/<user>/recipes/", endpoint = "userrecipes")`
+
+`api.add_resource(RecipesCollection, "/api/recipes/", endpoint = "recipes")`
+
+`api.add_resource(RecipeItem, "/api/recipes/<recipe>/",endpoint = "single_recipe")`
+
+`api.add_resource(CommentsCollection, "/api/user/<user>/<recipe>/comment/", endpoint="user_comment")`
+
+hence, we can see that converters are used in different URI 
+
+`api.add_resource(CommentsCollection, "/api/<recipe>/comment/" , endpoint="recipe_comments")`
+
+`api.add_resource(CommentItem, "/api/user/<recipe>/comment/", endpoint="user_comment_Item")`
+
+
+
 
 ---
 
