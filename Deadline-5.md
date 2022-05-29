@@ -95,8 +95,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: ![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/master/Recipe.png)
-
+:pencil2: ![](https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/master/Recipe_1.PNG)
 ---
 
 ### Screen workflow
