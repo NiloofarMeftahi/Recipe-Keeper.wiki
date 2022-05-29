@@ -5,8 +5,7 @@ https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/f701fe01c638d0b062b653bbb2
 
 <h2>link to the API test:</h2>
 
-https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/a9da0682fa4b3edab2486cc60bc0c64c2ee6383d/api%20test.py
-
+https://github.com/NiloofarMeftahi/Recipe-Keeper/blob/6e5d9db9b2008f8550414500c2daca6981495662/Deadline3/api%20test.py
 
 
 :bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 3** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
