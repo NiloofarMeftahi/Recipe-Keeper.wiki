@@ -259,7 +259,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Caching is used in our project in recipe resource to minimize the response time when calling the same request. In recipe resource, multiple clients may request the same recipe over and over again. Though, it would be useful if we have it cached, and return it without going through the whole process all over again, which will lead to waste time and resources. We used "FileSystemCache", which mainly stores into a specified directory as files. Moreover, we did not set time out or expiration time for the caching, since _we think_ once a page is complete, it will never be changed.
 
 ---
 
