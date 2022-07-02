@@ -76,8 +76,8 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 :pencil2: *Write here your text*
 
-As mentioned before RecipeKeeper provides food enthusiasts the opportunity to share their favorite recipes, access other recipes, and comment on them. They can also read others' comments on recipes to get a better grasp on the quality of each dish.
-Moreover, this API makes it possible for applications such as health and sport application to set up specific criteria based on their users' need to pull out the appropriate recipe based on ingredients. In this case, the client is an application that is using the API resources "recipes" which includes both ingredients and the recipe for cooking the dish.
+As mentioned before RecipeKeeper provides food enthusiasts the opportunity to share their favorite recipes, access other recipes, and comment on them. They can also read others' comments on recipes to get a better grasp on the quality of each dish. These clients will use all resources "users", "recipes" and "comments".
+Moreover, this API makes it possible for applications such as health and sport application to set up specific criteria based on their users' need to pull out the appropriate recipe based on ingredients. For instance, a medical application can set up criteria based on nutrients, food allergies, etc. In this case, the client is an application that is using the API resources "recipes" which includes both ingredients and the recipe for cooking the dish. And "users" which in this case would be the application. 
 
 
 ## Client design
